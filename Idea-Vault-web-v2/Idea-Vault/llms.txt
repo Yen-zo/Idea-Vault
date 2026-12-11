@@ -1,0 +1,20 @@
+# Idea Vault
+
+> A free, local-first idea tracker and project organizer for capturing, organizing, and revisiting ideas without task checklists.
+
+Idea Vault is a responsive web application for students, developers, independent creators, and anyone managing personal ideas or projects. No account, subscription, or backend is required. Ideas and settings are saved in the browser, not synchronized between devices. The app is not a full word processor or spreadsheet.
+
+## Features
+
+- Capture and categorize ideas with headings, subheadings, rich-text descriptions, basic tables, and image attachments.
+- Track ideas that are not started, in progress, paused, or completed.
+- Group related ideas into projects and customize the active-idea limit.
+- Automatically archive completed ideas after 7 days and never-started ideas after 14 days by default; retention is configurable and checked while the app is open or reopened.
+- Search, filter, restore archived ideas, and export or import JSON backups.
+- Use light, dark, or device-matched appearance on desktop and mobile.
+- Store data locally with no required network service; storage is not encrypted.
+
+## Resources
+
+- [Idea Vault web application](./index.html): Open the idea tracker.
+- [Documentation](./README.md): Setup, features, storage rules, and limitations.
