@@ -53,7 +53,7 @@ The HTML includes a descriptive title, description, indexing directives, and Ope
 
 ## AI Disclosure
 
-AI was used in bugfixing, and making the README sound more profressional. Code is mostly written by me.
+As i make this a more profressional project, AI was used more often. I generated all the ideas, limited the AI to purely writing code, and AI never had creative liberity. All generated code is looked over and reviewed before it ever makes it to github.
 
 ## Storage and limitations
 
