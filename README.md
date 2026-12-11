@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="logo.png" width="120" alt="Idea Vault Logo">
+</p>
 # Idea Vault
 
 A lightweight, local-first idea organizer. Capture ideas, organize them into projects, pause or complete them, and revisit them when you are ready. No task checklists, accounts, backend, external libraries, or paid services.
